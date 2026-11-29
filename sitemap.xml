@@ -1,8 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://vrinteriorsdesignstudio.in/</loc></url>
-  <url><loc>https://vrinteriorsdesignstudio.in/work.html</loc></url>
-  <url><loc>https://vrinteriorsdesignstudio.in/contact.html</loc></url>
-  <url><loc>https://vrinteriorsdesignstudio.in/blog/interior-designers-in-thane/</loc></url>
-  <url><loc>https://vrinteriorsdesignstudio.in/thane-residential-interior-design-cost.html</loc></url>
-  <url><loc>https://vrinteriorsdesignstudio.in/blog/best-interior-designers-in-thane-vr-interiors.html</loc></url></urlset>
+<url>
+<loc>https://vrinteriorsdesignstudio.in/</loc>
+</url>
+<url>
+<loc>https://vrinteriorsdesignstudio.in/work.html</loc>
+</url>
+<url>
+<loc>https://vrinteriorsdesignstudio.in/contact.html</loc>
+</url>
+<url>
+<loc>https://vrinteriorsdesignstudio.in/blog/interior-designer-in-thane.html</loc>
+</url>
+<url>
+<loc>https://vrinteriorsdesignstudio.in/thane-residential-interior-design-cost.html</loc>
+</url>
+<url>
+<loc>https://vrinteriorsdesignstudio.in/blog/best-interior-designers-in-thane-vr-interiors.html</loc>
+</url>
+</urlset>
